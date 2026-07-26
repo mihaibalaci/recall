@@ -217,14 +217,6 @@ See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for full instructions.
 | | Service Mesh | Istio (mTLS, traffic policies, observability) |
 | | Monitoring | OpenTelemetry → Grafana / Prometheus |
 
-## Cost at Scale
-
-For 600 engineers, 24K sessions/day:
-- Infrastructure: ~$13K/month (vs $38K in v1)
-- LLM: ~$6.3K/month (vs $31.5K in v1)
-- Cost per engineer: **~$32/month**
-- Token savings for AI usage: estimated **$50K+/month** in reduced prompt costs
-
 ## License
 
 Internal / Proprietary
