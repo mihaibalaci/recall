@@ -219,4 +219,5 @@ See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for full instructions.
 
 ## License
 
-Internal / Proprietary
+OpenSource
+created by MihaiBalaci
